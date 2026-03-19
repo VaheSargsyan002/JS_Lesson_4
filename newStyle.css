@@ -1,0 +1,281 @@
+:root {
+  --accent: #8fb3ff;
+  --bg-card: #ffffff;
+  --bg-page: #e9e9ef;
+  --border: #d8dbe2;
+  --border-light: #e5e5e5;
+  --danger: rgb(242, 58, 60);
+  --success: #26c04f;
+  --success-hover: #20a844;
+  --table-header: #e8edf7;
+  --table-side: #edf1f7;
+  --text-dark: #333;
+  --text-light: #888;
+  --text-main: #444;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#otherFieldContainer {
+  display: none;
+  margin-top: 10px;
+}
+
+#reference-group.group-error {
+  background-color: rgb(255, 230, 230);
+  border: 1px solid var(--danger);
+  border-radius: 4px;
+  padding: 10px;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: Arial, sans-serif;
+}
+
+.checkbox-box {
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  height: 18px;
+  position: relative;
+  width: 18px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 28px 16px;
+}
+
+.custom-checkbox {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  font-size: 14px;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.custom-checkbox input {
+  display: none;
+}
+
+.custom-checkbox input:checked + .checkbox-box {
+  background-color: #2f6df6;
+  border-color: #2f6df6;
+}
+
+.custom-checkbox input:checked + .checkbox-box::after {
+  color: #fff;
+  content: "✔";
+  font-size: 12px;
+  left: 3px;
+  position: absolute;
+  top: -2px;
+}
+
+.customer-form {
+  padding: 22px 22px 28px;
+}
+
+.error-message {
+  color: var(--danger);
+  font-size: 12px;
+  margin-top: 6px;
+}
+.form-blur {
+  filter: blur(4px);
+  opacity: 0.4;
+  pointer-events: none;
+  user-select: none;
+}
+
+.form-card {
+  position: relative;
+}
+
+#success-message {
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: 8px;
+  left: 50%;
+  padding: 24px;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(100% - 40px);
+  z-index: 10;
+}
+
+.input-error {
+  border: 1px solid var(--danger) !important;
+}
+
+.form-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  max-width: 520px;
+  width: 100%;
+}
+
+.form-card__title {
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-dark);
+  font-size: 28px;
+  font-weight: 700;
+  padding: 22px;
+}
+
+.form-divider {
+  border-top: 1px solid var(--text-light);
+  margin: 22px 0;
+}
+
+.form-field {
+  margin-bottom: 8px;
+}
+
+.form-field--small {
+  max-width: 260px;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-label {
+  color: #555;
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.form-label span {
+  color: var(--danger);
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row--two .form-field {
+  flex: 1;
+}
+
+.group-error {
+  background-color: rgb(255, 237, 237);
+  border: 1px solid var(--danger);
+  border-radius: 4px;
+  padding: 10px;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  color: var(--text-main);
+  font-size: 13px;
+  padding: 8px 10px;
+  width: 100%;
+}
+
+.input-error {
+  border: 1px solid var(--danger);
+}
+
+.reference-table {
+  border-collapse: collapse;
+  margin-top: 8px;
+  width: 100%;
+}
+
+.reference-table input.input-error {
+  border: 1px solid var(--danger);
+}
+
+.reference-table input,
+.table-input {
+  border: 1px solid var(--border);
+  font-size: 12px;
+  outline: none;
+  padding: 6px;
+  width: 100%;
+}
+
+.reference-table tbody td:first-child {
+  background-color: var(--table-side);
+  font-weight: 600;
+  width: 40px;
+}
+
+.reference-table td,
+.reference-table th {
+  border: 1px solid var(--border);
+  font-size: 12px;
+  text-align: center;
+}
+
+.reference-table thead th {
+  background-color: var(--table-header);
+  font-weight: 600;
+}
+
+small {
+  color: var(--text-light);
+  display: block;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.submit-btn {
+  background-color: var(--success);
+  border: none;
+  border-radius: 2px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+  padding: 10px 24px;
+}
+
+.submit-btn:hover {
+  background-color: var(--success-hover);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+textarea {
+  min-height: 86px;
+  resize: vertical;
+}
+
+@media (max-width: 700px) {
+  .customer-form {
+    padding: 18px;
+  }
+
+  .form-card__title {
+    font-size: 22px;
+    padding: 18px;
+  }
+
+  .form-field--small {
+    max-width: 100%;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}   

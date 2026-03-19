@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Details Form</title>
+  <link rel="stylesheet" href="newStyle.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="form-card">
+      <h2 class="form-card__title">Customer Details:</h2>
+
+      <form class="customer-form" id="customer-form">
+        <div class="form-group" id="full-name-group">
+          <label class="form-label" for="first-name">Full Name <span>*</span></label>
+
+          <div class="form-row form-row--two">
+            <div class="form-field">
+              <input type="text" id="first-name" name="first-name"/>
+              <small>First Name</small>
+            </div>
+
+            <div class="form-field">
+              <input type="text" id="last-name" name="last-name"/>
+              <small>Last Name</small>
+            </div>
+          </div>
+
+          <p class="error-message" id="name-error"></p>
+        </div>
+
+        <div class="form-group" id="address-group">
+          <label class="form-label" for="street">Address <span>*</span></label>
+
+          <div class="form-field">
+            <input type="text" id="street" name="street-1"/>
+            <small>Street Address</small>
+          </div>
+
+          <div class="form-field">
+            <input type="text" id="street2" name="street-2"/>
+            <small>Street Address Line 2</small>
+          </div>
+
+          <div class="form-row form-row--two">
+            <div class="form-field">
+              <input type="text" id="city" name="city"/>
+              <small>City</small>
+            </div>
+
+            <div class="form-field">
+              <input type="text" id="state" name="state"/>
+              <small>State / Province</small>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <input type="text" id="zip" name="zip" />
+            <small>Postal / Zip Code</small>
+          </div>
+
+          <p class="error-message" id="address-error"></p>
+        </div>
+
+        <div class="form-group" id="phone-group">
+          <label class="form-label" for="phone">Phone Number <span>*</span></label>
+          <div class="form-field form-field--small">
+            <input type="text" id="phone" placeholder="(000) 000-0000" name="phone"/>
+          </div>
+          <p class="error-message" id="phone-error"></p>
+        </div>
+
+        <div class="form-group" id="email-group">
+          <label class="form-label" for="email">E-mail</label>
+          <div class="form-field form-field--small">
+            <input type="text" id="email" placeholder="ex: email@yahoo.com"  name="email"/>
+            <small>example@example.com</small>
+          </div>
+          <p class="error-message" id="email-error"></p>
+        </div>
+
+        <hr class="form-divider" />
+
+        <div class="form-group" id="list-group">
+          <label class="form-label" for="option">How did you hear about us? <span>*</span></label>
+
+          <div class="form-field form-field--small" id="list">
+            <select name="options" id="option">
+              <option value="" selected disabled>Please Select</option>
+              <option value="none">None</option>
+              <option value="newspaper">Newspaper</option>
+              <option value="internet">Internet</option>
+              <option value="magazine">Magazine</option>
+              <option value="other">Other (Please specify...)</option>
+            </select>
+          </div>
+
+          <p class="error-message" id="list-error"></p>
+        </div>
+
+        <div id="otherFieldContainer">
+          <label class="form-label" for="otherField">Other <span>*</span></label>
+          <input type="text" id="otherField" name="otherField" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="feedback">Feedback about us:</label>
+          <textarea id="feedback" rows="4"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="suggestions">Suggestions if any for further improvement:</label>
+          <textarea id="suggestions" rows="4" name="suggestions"></textarea>
+        </div>
+
+        <div class="form-group" id="recommend-group">
+          <label class="form-label">Will you be willing to recommend us?</label>
+
+          <div class="radio-group">
+            <label class="custom-checkbox">
+              <input type="checkbox" name="recommend" value="yes" />
+              <span class="checkbox-box"></span>
+              Yes
+            </label>
+
+            <label class="custom-checkbox">
+              <input type="checkbox" name="recommend" value="maybe" />
+              <span class="checkbox-box"></span>
+              Maybe
+            </label>
+
+            <label class="custom-checkbox">
+              <input type="checkbox" name="recommend" value="no" />
+              <span class="checkbox-box"></span>
+              No
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group" id="reference-group">
+          <label class="form-label">Please give reference of any two people whom you feel:</label>
+
+          <div class="table-wrap">
+            <table class="reference-table" id="reference-table">
+              <thead>
+                <tr>
+                  <th></th>
+                  <th>Full Name</th>
+                  <th>Address</th>
+                  <th>Contact Number</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td><input type="text" class="ref-name" name="ref-name"/></td>
+                  <td><input type="text" class="ref-address" name="ref-address"/></td>
+                  <td><input type="text" class="ref-phone" name="ref-phone"/></td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td><input type="text" class="ref-name" name="ref-name"/></td>
+                  <td><input type="text" class="ref-address" name="ref-address"/></td>
+                  <td><input type="text" class="ref-phone" name="ref-phone"/></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="error-message" id="reference-error"></p>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+
+      <div id="success-message" style="display: none; text-align: center; margin-top: 20px;">
+        <img src="60c0e28575cd7c21701806fd_q1cunpuhbdreMPFRSFLyfUXNzpqv_I5fz_plwv6gV3sMNXwUSPrq88pC2iJijEV7wERnKXtdTA0eE4HvdnntGo9AHAWn-IcMPKV-rZw1v75vlTEoLF4OdNqsRb7C6r7Mvzrm7fe4.png" alt="success" style="max-width: 200px;" />
+        <h2 style="color: green;">Thank you!</h2>
+      </div>
+    </div>
+  </div>
+
+</body>
+  <script src="./index.js"></script>
+
+</html>
+
